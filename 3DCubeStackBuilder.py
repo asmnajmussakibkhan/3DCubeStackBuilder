@@ -30,7 +30,7 @@ MAX_CAMERA_DISTANCE = 800
 DROP_DISTANCE = 100
 FALL_SPEED = 600
 
-class GameState:
+class Game:
     def __init__(self):
         self.tower_cubes = []
         self.falling_cube = None
@@ -393,7 +393,7 @@ def main():
     glutInitWindowSize(WINDOW_WIDTH, WINDOW_HEIGHT)
     glutInitWindowPosition(0, 0)
     glutCreateWindow(b"3D Cube Stack Builder")
-    global_game_state = GameState()
+    global_game_state = Game()
     global_game_state.setup_initial_level()
     glClearColor(0.1, 0.1, 0.1, 1.0)
     glutDisplayFunc(showScreen)
